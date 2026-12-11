@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,13 +10,19 @@
     <!-- Open Graph / Compartilhamento -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Instituto Élysée">
+    <meta property="og:url" content="https://demo-clinica-premium.vercel.app/">
     <meta property="og:title" content="INSTITUTO ÉLYSÉE • Dermatologia de Alta Precisão &amp; Longevidade">
     <meta property="og:description" content="Medicina estética integrativa, rejuvenescimento tridimensional e longevidade nos Jardins, São Paulo.">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85">
+    <meta property="og:image" content="https://demo-clinica-premium.vercel.app/og-cover.jpg">
+    <meta property="og:image:secure_url" content="https://demo-clinica-premium.vercel.app/og-cover.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="INSTITUTO ÉLYSÉE • Dermatologia de Alta Precisão &amp; Longevidade">
     <meta name="twitter:description" content="Medicina estética integrativa, rejuvenescimento tridimensional e longevidade nos Jardins, São Paulo.">
-    <meta name="twitter:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85">
+    <meta name="twitter:image" content="https://demo-clinica-premium.vercel.app/og-cover.jpg">
 
     <!-- Favicon Élysée -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231A1816'/%3E%3Crect x='3' y='3' width='58' height='58' rx='15' fill='none' stroke='%23C5A880' stroke-opacity='0.65' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23C5A880' font-family='Georgia, serif' font-size='32' font-style='italic'%3E%C3%89%3C/text%3E%3C/svg%3E">
@@ -173,14 +179,14 @@
     <!-- 1. NAVBAR DE LUXO FLUTUANTE (FIXA, ESTÁVEL E SEM COLISÕES) -->
     <!-- ================================================================= -->
     <header class="fixed top-0 left-0 right-0 z-50 px-4 sm:px-8 py-4 transition-all duration-300">
-        <nav class="max-w-7xl mx-auto rounded-full py-3 px-6 sm:px-8 flex items-center justify-between glass-luxury shadow-[0_10px_30px_rgba(26,24,22,0.06)]">
+        <nav class="max-w-7xl mx-auto rounded-full py-3 px-5 sm:px-8 flex items-center justify-between gap-2 glass-luxury shadow-[0_10px_30px_rgba(26,24,22,0.06)]">
             
             <!-- Logotipo do Instituto -->
-            <a href="#hero" class="flex flex-col group">
+            <a href="#hero" class="flex flex-col group min-w-0">
                 <span class="font-serif text-2xl sm:text-3xl font-medium tracking-[0.22em] text-elysee-onyx group-hover:text-elysee-goldDark transition-colors">
                     ÉLYSÉE
                 </span>
-                <span class="text-[8px] tracking-[0.4em] text-elysee-goldDark font-semibold uppercase -mt-1">
+                <span class="text-[8px] tracking-[0.24em] sm:tracking-[0.4em] text-elysee-goldDark font-semibold uppercase -mt-1">
                     Dermatologia & Longevidade
                 </span>
             </a>
@@ -224,13 +230,13 @@
     <!-- ================================================================= -->
     <!-- 2. GAVETA EM TELA CHEIA (MOBILE LUXURY DRAWER) -->
     <!-- ================================================================= -->
-    <div id="mobile-drawer" class="hidden-drawer fixed inset-0 z-50 glass-dark text-white flex flex-col justify-between p-8 overflow-y-auto">
+    <div id="mobile-drawer" data-lenis-prevent class="hidden-drawer fixed inset-0 z-50 glass-dark text-white flex flex-col justify-between p-8 overflow-y-auto">
         <div class="flex items-center justify-between pb-6 border-b border-white/10">
             <div>
                 <span class="font-serif text-2xl tracking-[0.2em] text-white">ÉLYSÉE</span>
                 <span class="block text-[8px] tracking-[0.35em] text-elysee-gold uppercase font-semibold">Jardins • São Paulo</span>
             </div>
-            <button id="close-drawer-btn" class="w-10 h-10 rounded-full bg-white/10 border border-white/15 text-white flex items-center justify-center hover:bg-white/20 transition">
+            <button id="close-drawer-btn" aria-label="Fechar menu" class="w-10 h-10 rounded-full bg-white/10 border border-white/15 text-white flex items-center justify-center hover:bg-white/20 transition">
                 <i class="fa-solid fa-xmark text-lg"></i>
             </button>
         </div>
@@ -272,7 +278,7 @@
     <!-- ================================================================= -->
     <!-- 3. HERO CINEMATOGRÁFICO (REFINADO: CONTRASTE AAA & DENSIDADE MOBILE) -->
     <!-- ================================================================= -->
-    <section id="hero" class="relative min-h-screen flex items-center justify-center text-center px-4 sm:px-8 pt-20 sm:pt-28 pb-12 sm:pb-16 overflow-hidden">
+    <section id="hero" class="relative min-h-screen flex items-center justify-center text-center px-4 sm:px-8 pt-28 pb-12 sm:pb-16 overflow-hidden">
         
         <!-- Fundo em Alta Resolução com Respiração Suave (Sem reflow/jank) -->
         <div class="absolute inset-0 w-full h-full overflow-hidden">
@@ -286,8 +292,8 @@
         <!-- Conteúdo Hero Perfeitamente Ancorado -->
         <div class="relative z-10 max-w-4xl mx-auto text-white">
             
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-xs font-semibold text-elysee-goldLight tracking-widest uppercase mb-5 sm:mb-6 shadow-xl">
-                <i class="fa-solid fa-sparkles text-[11px] text-amber-200"></i>
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-[11px] sm:text-xs font-semibold text-elysee-goldLight tracking-wider sm:tracking-widest uppercase mb-5 sm:mb-6 shadow-xl">
+                <i class="fa-solid fa-gem text-[11px] text-amber-200"></i>
                 <span>Medicina Estética Integrativa & Longevidade</span>
             </div>
 
@@ -340,7 +346,7 @@
         <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 sm:gap-16 items-center">
             
             <!-- Coluna Visual com Tamanho Proporcionado no Desktop -->
-            <div class="lg:col-span-5 relative flex justify-center">
+            <div class="lg:col-span-5 relative flex justify-center mb-8 lg:mb-0">
                 <div class="relative w-full max-w-[440px] max-h-[500px] rounded-3xl overflow-hidden shadow-2xl border border-elysee-border aspect-[4/5] img-card">
                     <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1000&q=80" 
                          alt="Cuidado Dermatológico e Rejuvenescimento Facial no Instituto Élysée" 
@@ -348,7 +354,7 @@
                 </div>
 
                 <!-- Card Flutuante de Filosofia Médica -->
-                <div class="absolute -bottom-6 -right-2 sm:-right-4 bg-white p-5 sm:p-6 rounded-2xl shadow-xl border border-elysee-border max-w-[280px]">
+                <div class="absolute -bottom-5 right-2 sm:-right-4 bg-white p-4 sm:p-6 rounded-2xl shadow-xl border border-elysee-border max-w-[265px] sm:max-w-[280px]">
                     <i class="fa-solid fa-quote-left text-xl text-elysee-gold mb-2 block"></i>
                     <p class="font-serif text-sm sm:text-base text-elysee-onyx italic leading-snug mb-2">
                         "O melhor procedimento é aquele que todos admiram, mas ninguém consegue apontar onde foi feito."
@@ -510,7 +516,7 @@
                                 </p>
                             </div>
                             <div class="pt-3 border-t border-stone-100 flex items-center justify-between text-xs">
-                                <span class="text-elysee-goldDark font-semibold"><i class="fa-solid fa-sparkles mr-1"></i> Zero Downtime</span>
+                                <span class="text-elysee-goldDark font-semibold"><i class="fa-solid fa-wand-magic-sparkles mr-1"></i> Zero Downtime</span>
                                 <a href="#contato" data-treatment="Protocolo Laser e Melasma" class="btn-select-treatment font-bold text-elysee-onyx hover:text-elysee-goldDark flex items-center gap-1">
                                     Agendar <i class="fa-solid fa-arrow-right text-[10px]"></i>
                                 </a>
@@ -577,11 +583,11 @@
             </p>
 
             <!-- Controle Seletor Interativo de Alta Tecnologia (Funciona com 1 toque) -->
-            <div class="inline-flex p-1.5 rounded-full bg-elysee-sand border border-elysee-border shadow-inner mb-8">
-                <button id="btn-show-before" class="px-5 sm:px-8 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all duration-300 bg-white text-elysee-onyx shadow-md">
-                    Linha de Base Inicial (D0)
+            <div class="inline-flex w-full sm:w-auto max-w-md sm:max-w-none p-1.5 rounded-2xl sm:rounded-full bg-elysee-sand border border-elysee-border shadow-inner mb-8 gap-1">
+                <button id="btn-show-before" type="button" class="flex-1 sm:flex-none px-3 sm:px-8 py-2.5 rounded-xl sm:rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wide sm:tracking-wider transition-all duration-300 bg-white text-elysee-onyx shadow-md">
+                    Linha de Base (D0)
                 </button>
-                <button id="btn-show-after" class="px-5 sm:px-8 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all duration-300 text-stone-500 hover:text-elysee-onyx">
+                <button id="btn-show-after" type="button" class="flex-1 sm:flex-none px-3 sm:px-8 py-2.5 rounded-xl sm:rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wide sm:tracking-wider transition-all duration-300 text-stone-500 hover:text-elysee-onyx">
                     Pós-Protocolo (D+30) ✨
                 </button>
             </div>
@@ -594,14 +600,14 @@
                     <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80" 
                          alt="Pele Inicial Antes do Procedimento" 
                          class="w-full h-full object-cover grayscale-[35%] brightness-95">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>
                     
-                    <div class="absolute bottom-6 left-6 text-left text-white">
-                        <span class="inline-block px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[10px] font-bold uppercase tracking-wider border border-white/20 mb-2">
+                    <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 text-left text-white">
+                        <span class="inline-block px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[10px] font-bold uppercase tracking-wider border border-white/20 mb-1.5 sm:mb-2">
                             D0 • Estado Inicial
                         </span>
-                        <h4 class="font-serif text-xl sm:text-2xl font-normal">Sinais de Opacidade e Poros Dilatados</h4>
-                        <p class="text-xs text-stone-300 font-light">Paciente relatava desidratação e perda do viço natural cutâneo.</p>
+                        <h4 class="font-serif text-lg sm:text-2xl font-normal leading-snug">Sinais de Opacidade e Poros Dilatados</h4>
+                        <p class="text-[11px] sm:text-xs text-stone-300 font-light mt-0.5">Paciente relatava desidratação e perda do viço natural cutâneo.</p>
                     </div>
                 </div>
 
@@ -610,14 +616,14 @@
                     <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80" 
                          alt="Pós-Tratamento Estético Luminoso" 
                          class="w-full h-full object-cover">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>
                     
-                    <div class="absolute bottom-6 left-6 text-left text-white">
-                        <span class="inline-block px-3 py-1 rounded-full bg-elysee-gold text-elysee-onyx text-[10px] font-bold uppercase tracking-wider shadow mb-2">
+                    <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 text-left text-white">
+                        <span class="inline-block px-3 py-1 rounded-full bg-elysee-gold text-elysee-onyx text-[10px] font-bold uppercase tracking-wider shadow mb-1.5 sm:mb-2">
                             D+30 • Protocolo Élysée Glow ✨
                         </span>
-                        <h4 class="font-serif text-xl sm:text-2xl font-normal">Uniformização de Tom & Viço Radiante</h4>
-                        <p class="text-xs text-stone-200 font-light">+38% melhora da textura dérmica e sustentação profunda de colágeno.</p>
+                        <h4 class="font-serif text-lg sm:text-2xl font-normal leading-snug">Uniformização de Tom & Viço Radiante</h4>
+                        <p class="text-[11px] sm:text-xs text-stone-200 font-light mt-0.5">+38% melhora da textura dérmica e sustentação profunda de colágeno.</p>
                     </div>
                 </div>
 
@@ -694,14 +700,14 @@
             
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 sm:gap-16 items-center">
                 
-                <div class="lg:col-span-5 relative flex justify-center">
+                <div class="lg:col-span-5 relative flex justify-center mb-6 lg:mb-0">
                     <div class="w-full max-w-[420px] rounded-3xl overflow-hidden shadow-2xl border border-elysee-border aspect-[3/4] img-card">
                         <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=85" 
                              alt="Dra. Sofia Valença • Diretora Clínica do Instituto Élysée" 
                              class="w-full h-full object-cover img-zoom">
                     </div>
                     
-                    <div class="absolute -bottom-6 -left-2 sm:-left-4 p-4 rounded-2xl bg-elysee-onyx text-white border border-elysee-gold/30 shadow-2xl">
+                    <div class="absolute -bottom-5 left-2 sm:-left-4 p-4 rounded-2xl bg-elysee-onyx text-white border border-elysee-gold/30 shadow-2xl">
                         <div class="flex items-center gap-3">
                             <div class="w-10 h-10 rounded-full bg-elysee-gold text-elysee-onyx flex items-center justify-center font-bold text-xs">
                                 <i class="fa-solid fa-certificate"></i>
@@ -747,7 +753,7 @@
                     </div>
 
                     <div class="pt-4">
-                        <a href="#contato" class="px-8 py-4 rounded-full bg-elysee-onyx text-elysee-gold text-xs font-bold tracking-widest uppercase shadow-xl hover:bg-elysee-goldDark hover:text-white transition-all">
+                        <a href="#contato" class="inline-flex items-center justify-center text-center w-full sm:w-auto px-7 sm:px-8 py-4 rounded-full bg-elysee-onyx text-elysee-gold text-xs font-bold tracking-widest uppercase shadow-xl hover:bg-elysee-goldDark hover:text-white transition-all">
                             Agendar Avaliação com a Dra. Sofia
                         </a>
                     </div>
@@ -790,7 +796,7 @@
                             </div>
                         </div>
 
-                        <a href="https://wa.me/5511988442200?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20exclusiva%20no%20Instituto%20%C3%89lys%C3%A9e." target="_blank" rel="noopener noreferrer" class="flex items-start gap-4 p-3 rounded-2xl bg-white/60 hover:bg-white border border-elysee-border transition group">
+                        <a id="concierge-wa-card" href="https://wa.me/5511988442200?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20exclusiva%20no%20Instituto%20%C3%89lys%C3%A9e." target="_blank" rel="noopener noreferrer" class="flex items-start gap-4 p-3 rounded-2xl bg-white/60 hover:bg-white border border-elysee-border transition group">
                             <div class="w-10 h-10 rounded-xl bg-green-500/10 text-green-600 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition">
                                 <i class="fa-brands fa-whatsapp text-lg"></i>
                             </div>
@@ -876,7 +882,7 @@
     <!-- ================================================================= -->
     <!-- 10. RODAPÉ DE ALTA GRIFE -->
     <!-- ================================================================= -->
-    <footer class="py-16 px-4 sm:px-8 bg-elysee-onyx text-stone-400 text-xs border-t border-elysee-gold/20">
+    <footer class="pt-16 pb-28 lg:pb-16 px-4 sm:px-8 bg-elysee-onyx text-stone-400 text-xs border-t border-elysee-gold/20">
         <div class="max-w-7xl mx-auto space-y-12">
             
             <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-12 border-b border-white/10">
@@ -923,7 +929,7 @@
                 <i class="fa-solid fa-list-ul text-elysee-goldDark"></i>
                 <span>Protocolos</span>
             </a>
-            <a href="https://wa.me/5511988442200?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20exclusiva%20no%20Instituto%20%C3%89lys%C3%A9e." target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-3 rounded-xl bg-elysee-onyx text-elysee-gold text-center text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-md">
+            <a id="mobile-wa-bar-btn" href="https://wa.me/5511988442200?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20exclusiva%20no%20Instituto%20%C3%89lys%C3%A9e." target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-3 rounded-xl bg-elysee-onyx text-elysee-gold text-center text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-md">
                 <i class="fa-brands fa-whatsapp text-sm"></i>
                 <span>WhatsApp VIP</span>
             </a>
@@ -933,18 +939,22 @@
     <!-- ================================================================= -->
     <!-- 12. TOAST NOTIFICATION FLUTUANTE (FEEDBACK DE DEMONSTRAÇÃO VIP) -->
     <!-- ================================================================= -->
-    <div id="demo-toast" class="fixed bottom-20 sm:bottom-8 right-4 left-4 sm:left-auto sm:right-8 z-50 max-w-md hidden opacity-0 pointer-events-none transition-all">
+    <div id="demo-toast" class="fixed bottom-24 lg:bottom-8 right-4 left-4 sm:left-auto sm:right-8 z-50 max-w-md hidden opacity-0 pointer-events-none transition-all">
         <div class="p-5 rounded-2xl bg-elysee-onyx/95 text-white border border-elysee-gold/50 shadow-2xl backdrop-blur-xl flex items-start gap-4">
             <div class="w-10 h-10 rounded-full bg-elysee-gold text-elysee-onyx flex items-center justify-center shrink-0 font-bold text-sm">
                 <i class="fa-solid fa-check"></i>
             </div>
-            <div class="flex-grow">
+            <div class="flex-grow min-w-0">
                 <h5 class="font-serif text-lg text-white font-normal mb-1">✦ Solicitação VIP Recebida</h5>
                 <p id="toast-message" class="text-xs text-stone-300 font-light leading-relaxed">
                     Obrigado. Nosso concierge entrará em contato em até 2 horas com os horários disponíveis.
                 </p>
+                <a id="toast-wa-link" href="https://wa.me/5511988442200" target="_blank" rel="noopener noreferrer" class="hidden mt-3 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-elysee-gold text-elysee-onyx text-[11px] font-bold uppercase tracking-wider hover:bg-white transition">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>Adiantar no WhatsApp</span>
+                </a>
             </div>
-            <button id="close-toast-btn" class="text-stone-400 hover:text-white text-xs p-1">
+            <button id="close-toast-btn" type="button" aria-label="Fechar aviso" class="text-stone-400 hover:text-white text-xs p-1">
                 <i class="fa-solid fa-xmark"></i>
             </button>
         </div>
@@ -958,34 +968,53 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
     <script>
-        gsap.registerPlugin(ScrollTrigger);
-
-        // 1. LENIS SMOOTH SCROLL (CONFIGURADO PARA LEVEZA TOTAL EM 60-120FPS)
-        const lenis = new Lenis({
-            duration: 1.0,
-            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-            touchMultiplier: 1.2,
-            smoothWheel: true,
-            smoothTouch: false,
-        });
-
-        function raf(time) {
-            lenis.raf(time);
-            requestAnimationFrame(raf);
+        const CLINIC_WHATSAPP = '5511988442200';
+        const hasGsap = typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined';
+        if (hasGsap) {
+            gsap.registerPlugin(ScrollTrigger);
         }
-        requestAnimationFrame(raf);
 
-        lenis.on('scroll', ScrollTrigger.update);
+        // 1. LENIS SMOOTH SCROLL (COM GUARDA CASO CDN FALHE)
+        let lenis = null;
+        if (typeof Lenis !== 'undefined') {
+            lenis = new Lenis({
+                duration: 1.0,
+                easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+                touchMultiplier: 1.2,
+                smoothWheel: true,
+                smoothTouch: false,
+            });
 
-        // 2. NAVEGAÇÃO DE MENU 100% FUNCIONAL POR ÂNCORA
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            function raf(time) {
+                lenis.raf(time);
+                requestAnimationFrame(raf);
+            }
+            requestAnimationFrame(raf);
+
+            if (hasGsap) {
+                lenis.on('scroll', ScrollTrigger.update);
+            }
+        }
+
+        function scrollToTarget(targetEl) {
+            if (!targetEl) return;
+            if (lenis) {
+                lenis.scrollTo(targetEl, { offset: -80 });
+            } else {
+                const top = Math.max(0, targetEl.getBoundingClientRect().top + window.scrollY - 80);
+                window.scrollTo({ top, behavior: 'smooth' });
+            }
+        }
+
+        // 2. NAVEGAÇÃO DE MENU 100% FUNCIONAL POR ÂNCORA (SEM DUPLICAR NO DRAWER)
+        document.querySelectorAll('a[href^="#"]:not(.mobile-nav-link)').forEach(anchor => {
             anchor.addEventListener('click', function(e) {
                 const targetId = this.getAttribute('href');
                 if (targetId && targetId !== '#') {
                     const targetEl = document.querySelector(targetId);
                     if (targetEl) {
                         e.preventDefault();
-                        lenis.scrollTo(targetEl, { offset: -80 });
+                        scrollToTarget(targetEl);
                     }
                 }
             });
@@ -993,7 +1022,7 @@
 
         // 3. WORD-SCRUB NA FILOSOFIA (AS PALAVRAS ACENDEM NO SCROLL)
         const scrubTarget = document.querySelector('.word-scrub-target');
-        if (scrubTarget) {
+        if (scrubTarget && hasGsap) {
             const words = scrubTarget.innerText.split(' ');
             scrubTarget.innerHTML = words.map(w => `<span class="word-token opacity-20 text-stone-400">${w}</span>`).join(' ');
 
@@ -1050,17 +1079,19 @@
         const mobileLinks = document.querySelectorAll('.mobile-nav-link');
 
         function openDrawer() {
+            if (!drawer) return;
             drawer.classList.remove('hidden-drawer');
             drawer.classList.add('active-drawer');
             document.body.style.overflow = 'hidden';
-            lenis.stop();
+            if (lenis) lenis.stop();
         }
 
         function closeDrawer() {
+            if (!drawer) return;
             drawer.classList.remove('active-drawer');
             drawer.classList.add('hidden-drawer');
             document.body.style.overflow = '';
-            lenis.start();
+            if (lenis) lenis.start();
         }
 
         if (menuBtn && closeBtn && drawer) {
@@ -1070,14 +1101,17 @@
             mobileLinks.forEach(link => {
                 link.addEventListener('click', (e) => {
                     const href = link.getAttribute('href');
-                    closeDrawer();
                     if (href && href.startsWith('#')) {
+                        e.preventDefault();
+                        closeDrawer();
                         const target = document.querySelector(href);
                         if (target) {
                             setTimeout(() => {
-                                lenis.scrollTo(target, { offset: -80 });
-                            }, 300);
+                                scrollToTarget(target);
+                            }, 260);
                         }
+                    } else {
+                        closeDrawer();
                     }
                 });
             });
@@ -1086,13 +1120,23 @@
         // 6. PRÉ-SELEÇÃO INTELIGENTE DE TRATAMENTO AO CLICAR EM "AGENDAR" NOS CARDS
         const selectTreatment = document.getElementById('select-tratamento');
         const treatmentBtns = document.querySelectorAll('.btn-select-treatment');
+        const conciergeWaCard = document.getElementById('concierge-wa-card');
+        const mobileWaBarBtn = document.getElementById('mobile-wa-bar-btn');
+
+        function syncTreatmentWhatsAppLinks(treatmentName) {
+            const msg = `Olá! Gostaria de solicitar uma avaliação exclusiva no Instituto Élysée com interesse em: ${treatmentName}.`;
+            const url = `https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(msg)}`;
+            if (conciergeWaCard) conciergeWaCard.href = url;
+            if (mobileWaBarBtn) mobileWaBarBtn.href = url;
+        }
 
         treatmentBtns.forEach(btn => {
-            btn.addEventListener('click', function(e) {
+            btn.addEventListener('click', function() {
                 const treatmentValue = this.getAttribute('data-treatment');
                 if (treatmentValue && selectTreatment) {
                     selectTreatment.value = treatmentValue;
-                    
+                    syncTreatmentWhatsAppLinks(treatmentValue);
+
                     // Adiciona destaque visual com pulso dourado
                     selectTreatment.classList.remove('highlight-field');
                     void selectTreatment.offsetWidth; // Força reflow para reiniciar animação
@@ -1101,18 +1145,27 @@
             });
         });
 
-        // 7. TOAST FEEDBACK DE DEMONSTRAÇÃO VIP AO ENVIAR FORMULÁRIO
+        // 7. TOAST FEEDBACK + ENVIO COMPATÍVEL COM VERCEL E NETLIFY + ATALHO WHATSAPP
         const formAgendamento = document.getElementById('form-agendamento');
         const demoToast = document.getElementById('demo-toast');
         const toastMsg = document.getElementById('toast-message');
+        const toastWaLink = document.getElementById('toast-wa-link');
         const closeToastBtn = document.getElementById('close-toast-btn');
         let toastTimeout = null;
 
-        function showToast(nome) {
+        function showToast(nome, waUrl) {
             if (!demoToast) return;
             const firstName = nome ? nome.split(' ')[0] : 'Estimado(a)';
             if (toastMsg) {
-                toastMsg.innerText = `Obrigado, ${firstName}. Nossa equipe de concierge entrará em contato em até 2 horas pelo WhatsApp.`;
+                toastMsg.textContent = `Obrigado, ${firstName}. Nossa equipe de concierge entrará em contato em até 2 horas pelo WhatsApp.`;
+            }
+            if (toastWaLink) {
+                if (waUrl) {
+                    toastWaLink.href = waUrl;
+                    toastWaLink.classList.remove('hidden');
+                } else {
+                    toastWaLink.classList.add('hidden');
+                }
             }
             demoToast.classList.remove('hidden', 'opacity-0', 'pointer-events-none');
             demoToast.classList.add('toast-active', 'opacity-100', 'pointer-events-auto');
@@ -1120,7 +1173,7 @@
             clearTimeout(toastTimeout);
             toastTimeout = setTimeout(() => {
                 hideToast();
-            }, 5500);
+            }, 7500);
         }
 
         function hideToast() {
@@ -1138,16 +1191,46 @@
 
         if (formAgendamento) {
             formAgendamento.addEventListener('submit', function(e) {
-                // Em ambiente de teste local, simula o sucesso de envio para demonstração
-                const isLocal = window.location.hostname === 'localhost' || window.location.hostname.startsWith('192.168.');
-                if (isLocal) {
-                    e.preventDefault();
-                    const nome = document.getElementById('input-nome')?.value || '';
-                    showToast(nome);
-                    formAgendamento.reset();
+                e.preventDefault();
+                const nome = document.getElementById('input-nome')?.value.trim() || '';
+                const whatsapp = document.getElementById('input-whatsapp')?.value.trim() || '';
+                const periodo = formAgendamento.querySelector('select[name="periodo"]')?.value || '';
+                const tratamento = selectTreatment?.value || 'Consulta Avaliativa';
+
+                const waMsg = [
+                    'Olá, Concierge do Instituto Élysée!',
+                    'Solicitei uma avaliação VIP pelo site:',
+                    `• Nome: ${nome}`,
+                    whatsapp ? `• Contato: ${whatsapp}` : '',
+                    tratamento ? `• Tratamento: ${tratamento}` : '',
+                    periodo ? `• Período preferencial: ${periodo}` : ''
+                ].filter(Boolean).join('\n');
+                const waUrl = `https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(waMsg)}`;
+
+                // Se estiver hospedado no Netlify, envia também silenciosamente para Netlify Forms
+                if (window.location.hostname.endsWith('.netlify.app')) {
+                    const formData = new FormData(formAgendamento);
+                    fetch('/', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                        body: new URLSearchParams(formData).toString()
+                    }).catch(() => {});
                 }
+
+                showToast(nome, waUrl);
+                formAgendamento.reset();
             });
         }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'Escape') return;
+            if (drawer && drawer.classList.contains('active-drawer')) {
+                closeDrawer();
+            }
+            if (demoToast && !demoToast.classList.contains('hidden')) {
+                hideToast();
+            }
+        });
 
         // 8. CONTROLE DINÂMICO DAS BOLINHAS (DOTS) DO CARROSSEL DE PROTOCOLOS
         const carousel = document.getElementById('protocolos-carousel');
